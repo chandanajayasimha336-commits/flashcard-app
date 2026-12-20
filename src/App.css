@@ -1,0 +1,134 @@
+.app {
+  max-width: 500px;
+  margin: 60px auto;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  padding: 0 20px;
+}
+
+.stats {
+  color: #555;
+  margin-bottom: 24px;
+}
+
+
+
+.scene {
+  perspective: 1000px;
+  cursor: pointer;
+}
+
+.card {
+  position: relative;
+  min-height: 200px;
+  transform-style: preserve-3d;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.card-face {
+  position: absolute;
+  inset: 0;
+  background: #ffffff;
+  color: #222;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 40px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.card-back {
+  transform: rotateY(180deg);
+  background: #f4f8ff;
+  border-color: #90caf9;
+}
+
+.card-face small {
+  margin-top: 16px;
+  color: #666;
+}
+
+.scene:hover .card:not(.is-flipped) {
+  transform: translateY(-2px);
+}
+
+.card small {
+  margin-top: 16px;
+  color: #888;
+}
+
+.buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+button {
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+}
+
+.btn-got-it {
+  background-color: #2e7d32;
+}
+
+.btn-review {
+  background-color: #d32f2f;
+}
+.add-form {
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 1px solid #e0e0e0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.add-form input {
+  padding: 12px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.btn-add {
+  background-color: #1976d2;
+}
+.summary {
+  background: #e8f5e9;
+  color: #1b5e20;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.btn-reset-score {
+  background-color: #546e7a;
+}
+
+.btn-delete {
+  background-color: #8e24aa;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.btn-shuffle {
+  background-color: #00897b;
+}
